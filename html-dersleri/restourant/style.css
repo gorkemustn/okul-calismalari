@@ -1,0 +1,75 @@
+.menü-item1 {
+    display: inline-block;
+    text-align: center;
+    margin: 40px;
+    text-align: center;
+}
+
+.menü-item1 img {
+    width: 150px; /* İstediğiniz boyutta ayarlayın */
+    height: auto; /* Oranları korumak için otomatik ayarlayın */
+    display: block;
+    margin: 0 auto;
+}
+
+.menü-item1 h3 {
+    margin-top: 10px;
+    font-size: 16px; /* İstediğiniz boyutta ayarlayın */
+    color: #fff;
+}
+
+ul{
+    list-style-type: none;
+    width: 100%;
+    background-color:rgb(64, 66, 66) ;
+    padding: 10px;
+    text-align: center;
+}
+ul li{
+    background-color: rgb(64, 66, 66);
+    
+    padding: 15px;
+    display: inline-block;
+    
+}
+ul li:hover{
+    background-color: rgb(131, 213, 245);
+    transition: 0.5s;
+
+}
+ul li a{
+    color:#fff  ;
+    text-decoration:color(from color srgb r g b);
+}
+ul li:nth-child(1){
+    background-color: rgb(240, 142, 13);
+    text-align: center;
+}
+.ana-menüitemi2 {
+    display: inline-block;
+    text-align: center;
+    margin: 70px;
+    color: #fff;
+}
+.ana-menüitemi2 img {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.ana-menüitemi2 {
+    margin-left: 20px;
+}
+body.background-image {
+    background-image: url(pexels-photo-3566120.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}  
+.header {
+    color: #75a3d8;
+    margin-left: 40%;
+}
+.content h2 {
+    color: #75a3d8;
+}
