@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="get" autocomplete="on" enctype="multipart/form-data">
+        Adınız <input type="text" name="ad" ıd="ad" size="30" autofocus>
+        <br><br>
+        Soyadınız <input type="text" name="soyad" id="soyad" size="30" autocomplete="off" maxlength="10" placeholder="maksimum 10 karakter" pattern="[AZaz09]{10}" onblur="mesaj">
+        <br><br>
+        telefon numaranız: <input type="text" name="telefon" id="telefon" size="15" value="02321112233">
+        <br><br>
+        site hakkındaki görüşleriniz: <br>
+        <textarea name="görüş" id="görüş" rows="5" cols="50">Buraya görüşlerinizi yazın.</textarea>
+        <br>
+        <input type="checkbox" id="seçim kimliği" name="seçim adı" value="evet"> yukarıdaki bilgiler tarafımdan yazılmıştır.
+        <br><br>
+        ödeme türü: <input type="checkbox" name="ödemetürü" id="odemeturu1" name="odemeturu1" value="kredi kartı" checked onchange="mesaj()">
+        kredi kartı <input type="checkbox" name="odemeturu2" id="odemeturu2" value="banka havalesi">
+        banka havalesi <input type="checkbox" name="odemeturu3" id="odemeturu3" value="kapidaodeme" disabled> kapıda ödeme 
+        <br><br>
+        cinsiyet:
+        <input type="radio" name="cinsiyet" id="cinsiyet" value="" checked> erkek
+        <input type="radio" name="cinsiyet" id="kadin" value="2" > kadın
+        <label for="kadin">kadın</label>
+        <input type="radio" name="cinsiyet" id="bos" value="0" disabled="disabled"> belirtmek istemiyorum.
+        <br><br>
+        öğrenim gördüğünüz şehir:
+        <input type="text" name="sehir" id="sehir" list="sehirler">
+        <datalist id="sehir">
+            <option value="antalya"></option>
+            <option value="izmir"></option>
+            <option value="istanbul"></option>
+        </datalist>
+        <br><br>
+        otomobil tercihiniz:
+        <select name="oto-tercih" id="oto-tercih">
+            <option value="mercedes">Mercedes<option>
+            <option value="bmw">Bmw</option>
+            <option value="audi">Audi</option>
+        </select>
+        <br><br>
+        otomobil menşeileri:
+        <select name="otomobiller" id="otomobiller">
+            <optgroup label="Alman otomobilleri">
+                <option value="mercedes">mercedes</option>
+                <option value="Bmw">Bmw</option>
+                <option value="Skoda">Skoda</option>
+            </optgroup>
+            <optgroup label="Japon otomobilleri">
+                <option value="toyota">toyota</option>
+                <option value="mazda">mazda</option>
+                <option value="honda">honda</option>
+            </optgroup>
+        </select>
+        <br><br>
+        kullanıcı adı: <input type="text" name="kadi" id="kadi" value="" maxlength="20" size="25">
+        <br><br>
+        kullanıcı şifresi: <input type="password" name="sifre" id="sifre" maxlength="20" size="25">
+        <br><br>
+
+        web sitesi adresiniz: <input type="url" name="web" id="web" value="" size="50">
+        <br><br>
+        e-posta adresiniz: <input type="email" name="mail" id="mail" size="" value="">
+        <br><br>
+        yaşadığız şehir: <input type="hidden" name="city" id="city" value="Eskişehir">
+        <br><br>
+        ülkeniz: <input type="hidden" name="ulke" id="ulke" value="Türkiye">
+        arabanın rengi: <input type="color" name="renk" id="renk" > 
+        <br><br>
+        başvuru dosyası ekleyin: <input type="file" id="dosya" name="dosya">
+        <br><br>
+        resminizi ekleyin: <input type="file">
+        <br><br>
+        randevu tarih ve saati:
+        <input type="datetime-local" name="tarih" id="tarih">
+        <br><br>
+        randevu ayı:
+        <input type="month" name="month" id="month">
+        <br><br>
+        randevu haftası:
+        <input type="week" name="week" id="week ">
+        <br><br>
+        istediğiniz ürün saysınısı belirleyiniz:
+        <input type="range" name="urunsayısı" id="urunsayısı" min="1" max="10"> 10
+        <p id="sonuç">seçilen ürün sayısı: </p>
+        <button type="button" onclick="hesapla()">Hesapla</button>
+        aram yapılacak sözcükler: <input type="search" name="arama" id="arama">      
+        <br><br>
+        <input type="reset" name="reset">
+        <br><br>
+        <input type="submit" name="gönder" id="gönder">
+        <br><br>
+
+        
+
+    </form>
+    
+</body>
+</html>
