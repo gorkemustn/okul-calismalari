@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #deneme {
+            display: none;
+        }
+        .d-inline {
+            display: inline;
+            border: 1px solid #000 ;
+        } 
+        .d-inline-block {
+            display: inline-block;
+            border: 1px solid #000
+        }
+        #tablo {
+            display: table;
+            border: 1px solid #000 ;
+
+        } 
+        .satir {
+            display: table-row;
+            border: 1px solid #000 ;
+            padding: 15px;
+        }
+        .sutun {
+            display: table-cell;
+            border: 1px solid #000 ;
+            padding: 15px;
+
+        } 
+        .d-width{
+            width: 700px;
+            border: 1px solid #000;
+
+        }
+        .max-width{
+            max-width: 700px;
+            border: 1px solid #000;
+
+
+        }
+        #kutu1 {
+            margin-left: auto;
+            margin-right: auto;
+            border: 1px solid #000;
+        }
+        #kutu2 {
+            width: 600px;
+            border: 1px solid #000;
+        }
+        #kutu3 {
+            text-align: center;
+            border: 1px solid #000;
+            width: 400px;
+        }
+        #kutu4 {
+            margin: auto;
+            border: 1px solid #000;
+        }
+        #d-relative{
+            position: relative;
+            border: 1px solid #000;
+            top: 10px;
+            left: 20px;
+            width: 400px;
+        }
+        div{
+            border: 1px solid #000;
+            width: 400px;
+            padding: 10px;
+        }
+        .d-absolute {
+            position: relative;
+            border: 1px solid #000;
+            width: 400px;
+            height: 200px;
+        } 
+        .mutlak {
+            position: absolute;
+            border: 1px solid #000;
+            right: 10px;
+            bottom: 10px;
+            width: 100px;
+            height: 50px;
+        }
+        .sabit {
+            position: fixed;
+            border: 1px solid #000;
+            width: 300px;
+            height: 200px;
+            left: 100px;
+            top: 100px;
+            background-color: yellow;
+        } 
+        .z-index-0 {
+            width: 150px;
+            height: 100px;
+            border: 1px solid #000;
+            background-color: rgb(128, 128, 128);
+            position: absolute;
+            left: 50px;
+            top: 50px;
+            z-index: 0;
+        }
+        .z-index-1 {
+            width: 150px;
+            height: 100px;
+            border: 1px solid #000;
+            background-color: rgb(235, 78, 6);
+            position: absolute;
+            left: 80px;
+            top: 70px;
+            z-index: 1;
+        }
+        .tasma {
+            width: 200px;
+            height: 100px;
+            border: 1px solid #000;
+            position: relative;
+            left: 40px;
+            top: 40px;
+            overflow-x: auto;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- div -->
+    <!-- Block elemandır -->
+    <!-- display: none/block/inline/inline-block -->
+    <!-- visibility:hidden den farkı nedir? -->
+     <div>içerik 1</div>
+     <div id="deneme">içerik 2</div>
+     <div style="visibility: hidden;">içerik 3</div>
+
+
+     <br><br>
+     <div class="d-inline">içerik 4</div>
+     <div class="d-inline-block">içerik 5</div>
+     <br><br>
+
+
+     <div id="table">
+        <div class="satir">
+            <div class="sutun">hücre 1</div>
+            <div class="sutun">hücre 2</div>
+            <div class="sutun">hücre 3</div>
+        </div>
+        <div class="satir">
+            <div class="sutun">hücre 4</div>
+            <div class="sutun">hücre 5</div>
+            <div class="sutun">hücre 6</div>
+        </div>
+     </div>
+
+
+
+
+
+    <!-- display: table, table-cell, table-row -->
+
+
+
+
+
+    <!-- width ve max-height  -->
+    <!-- Display özelliği block olan etiketler için width ve max-width değerlerini ayarlamak mümkündür -->
+    <!-- Yatay kaydırma çubuğu istenmediği için max-width kullanılarak esnek bir genişlik belirlenebilir. Sayfa küçültüldüğünde orantısal olarak genişlik te küçülür. -->
+
+    <div class="d-width">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur eligendi, necessitatibus ut tenetur non maiores assumenda laboriosam id, reprehenderit optio modi accusamus dolorem nihil nobis in voluptas vero quibusdam molestiae, fuga aperiam quisquam unde. Deleniti harum doloremque id laborum, voluptate corporis excepturi pariatur vitae quos! Nulla numquam harum, impedit dolorum voluptatibus quod sequi, reiciendis aspernatur, inventore in quaerat! Sapiente, facere.</div>
+    <div class="d-max-width">Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic rem praesentium voluptatum nobis provident voluptates exercitationem voluptatem, architecto, dolor, quam soluta incidunt tenetur voluptatibus deleniti eos doloremque eligendi officiis aliquid.</div>
+ 
+
+
+
+
+
+    <!-- margin -->
+    <!-- HTML elemanlarının diğer elemanlar ile arasındaki mesafeyi ayarlar -->
+    <!-- margin: left/right/top/bottom/auto -->
+    <!-- magin-left:auto, margin-right:auto / margin:auto ile sayfada ortalama yapılır-->
+     <div id="kutu1">kutu1</div>
+     <div id="kutu2">
+        <div id="kutu3">kutu3</div>
+        <div id="kutu4">kutu4</div>
+     </div>
+
+     <br><br>
+
+
+
+
+
+
+
+    <!-- position -->
+    <!-- HTML elemanlarının ne tür bir pozisyon/mevki/konuma sahip olacağını ayarlar -->
+    <!-- HTML sayfasındaki elemanların konumları left, right, top ve bottom özellikleri ile ayarlanabilir. Ancak bu ayarlamaların istenilen şekilde çalışabilmesini sağlamak için öncelikle position özelliği ile konum türü belirlenmelidir. -->
+
+    <!-- position:static (default)/relative/absolute/fixed -->
+
+    <!-- position: static olursa top, right, bottom ve left özelliklerinden etkilenmezler. Sayfada sabit yerleri yoktur. Sayfanın akışına göre pozisyonları browser tarafından ayarlanır.  -->
+    <!-- position: relative, konumu görecelidir. Değer atanmazsa static gibi davranırlar. Top, right, bottom ve left özelliklerine değer atanması durumunda normalde olmaları gereken konumlarından belirtilen değer kadar sapma gösterirler  -->
+
+     <div>içerik 10</div>
+     <div id="d-relative">içerik 11</div>
+     <div>içerik 12</div>
+     <br><br>
+
+
+
+    <!-- position: absolute, pozisyonu mutlak anlamına gelmektedir. -->
+    <!-- top, right, bottom ve left özelliklerine değer atanmalıdır. -->
+    <!-- Böylece bu eleman için web sayfasında veya bulunduğu blok içinde sabit bir konum belirlenmiş olur. -->
+    <!-- Mantık olarak left ile right ve top ile bottom özellikleri aynı anda kullanılmamalıdır. -->
+
+    <!-- Eğer position özelliği absolute olarak ayarlanan bir elaman bir blok içinde yer almıyorsa, koordinatları tarayıcı penceresi referans alınarak belirlenir, eğer position özelliği static olmayan başka bir blok içinde yer alıyorsa koordinatları bu bloğun sınırları referans alınarak belirlenir.-->
+
+    <!-- Position özelliği absolute olarak ayarlanan bir elaman kaydırma çubuğu ile hareket eder. Ayrıca bu özelliğe sahip elemanlar sayfa akışından bağımsız oldukları için sayfadaki diğer elemanlar ile üst üste gelebilirler. -->
+
+    <!-- Position özelliği absolute olan ögeler dikey kaydırma çubuğu kullanılırsa, sayfa içerisinde hareket ederler. -->
+     <div class="d-absolute">D-Absolute
+        <div class="mutlak">Mutlak Konum-1</div>
+     </div>
+
+     <div class="mutlak">mutlak konum-2</div>
+
+     <br><br><br>
+
+
+
+
+
+
+
+
+
+    <!-- Position özelliği fixed olan bir elemanın koordinatları tarayıcı penceresi referans alınarak belirlenir ve bu eleman tarayıcı penceresine sabitlenir. Bir başka deyişle kaydırma çubukları ile sayfa içinde hareket edildiğinde bu elemanların tarayıcı penceresine göre yerleri değişmez. Bu elaman için left, right, top veya bottom özelliklerine değer atanmalıdır.-->
+
+     <p>paragraf1</p>
+     <p>paragraf1</p>
+     <p>paragraf1</p>
+     <p>paragraf1</p>
+     <p>paragraf1</p>
+     <p>paragraf1</p>
+     <p>paragraf1</p>
+     <p>paragraf1</p>
+     <p>paragraf1</p>
+     <p>paragraf1</p>
+     <p>paragraf1</p>
+     <div class="sabit">sabit konum</div>
+
+
+
+
+
+    <!-- Sayfa içinde position özelliği absolute, relative ve fixed olan elemanlar olduğu zaman, bu elemanların koordinatları kesişebilir ve üst üstü gelebilir. -->
+
+    <!-- Yazılma sırası dikkate alınarak, kodda en son yazılan eleman en üstte görünür. ->
+
+    <-- Bu durum elemenların z-index özelliğine farklı değerler atanarak değiştirilebilir. Z-index özelliğine tam sayı değerler verilir. Z-index değeri yüksek olan eleman, düşük olan elemanın üstünde görünecektir. Z-index özelliğine negatif tamsayı değerler de verilebilir. -->
+
+
+     <h1>Başlık</h1>
+     <p>paragraf içeriği</p>
+     <p>paragraf içeriği</p>
+    <div class="z-index-1">Div1</div>
+    <div class="z-index-0">Div2</div>
+
+
+
+
+
+    <!-- overflow -->
+    <!-- Overflow kelimesi taşmak, dışına taşmak anlamlarına gelmektedir. Bu özellik, genişlik ve yükseklik özellikleri belirtilen elemanların içeriğinin sığmaması, taşması durumunda nasıl davranılacağı ile ilgilidir. -->
+    <!-- Bu özellik visible, hidden, scroll ve auto olmak üzere 4 değer alabilmektedir. Varsayılan değer visible değeridir. -->
+    <!-- overflow-x ve overflow-y özellikleri de kullanılabilir. -->
+
+
+
+
+    <div class="tasma">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque corrupti necessitatibus veritatis inventore rem? Blanditiis, corporis. Repellat, sequi? Nemo repellat explicabo, accusamus veniam fugiat voluptatum nobis accusantium, iste aperiam, exercitationem magnam dolores nam ex esse animi laborum cupiditate voluptatem officiis nostrum iure perferendis maiores fugit. Dolores enim vel quas optio esse placeat eos repudiandae reiciendis cumque animi porro harum, quod eum excepturi ducimus amet commodi ad! Maiores aspernatur sequi minus provident voluptas vel quod nostrum porro architecto. Sit doloremque fugit illum optio deserunt odio dignissimos? Tempora quaerat odio possimus culpa cupiditate placeat obcaecati architecto eum, veritatis provident ipsa ea sapiente quas. Neque nulla molestias sint voluptate tenetur ipsa alias culpa modi. Repellendus necessitatibus quibusdam nobis. Libero consequatur sed culpa dolor, ullam inventore quo praesentium reprehenderit beatae sequi esse nemo, quis fugiat et nobis voluptas rerum maxime ab optio consequuntur aliquam dignissimos deleniti saepe officiis. Voluptate atque fugit laborum rerum sit error ratione! Similique, quasi cumque quae eligendi numquam atque odio rerum accusamus architecto corporis officiis ratione cum veritatis blanditiis quia asperiores provident magni beatae. Omnis recusandae doloribus itaque totam commodi sit dolore, porro natus blanditiis facilis. Voluptate saepe eius a nisi provident ullam iste alias, reiciendis animi! Ut, aut!
+
+    </div>
+
+    <br><br>
+    <br><br><br>
+
+
+
+
+
+</body>
+
+</html>

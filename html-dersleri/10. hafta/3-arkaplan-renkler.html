@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!-- & Arkaplan Rengi -->
+    <!-- Bir HTML ögesinin arka plan rengini değiştirmek için background-color özelliği kullanılır. Varsayılan değer, transparent (transparan)'dır. Dört farklı türde renk değeri alabilir:
+
+        * Renk Adı: White, Black, Red, Blue, Purple vb. (147 ön tanımlı renk vardır)
+        * Hexadecimal Renk Kodu: 16'lık sayı tabanında bir RGB renk kodu.
+        * RGB() ve RGBA() Fonksiyonları: 0-255 arasında sayı değerleri belirterek RGB (Red, Green, Blue) renkler tanımlamanıza olanak sağlarlar. RGBA() fonksiyonunu kullanarak hem rengi hem de rengin görünürlüğünü (alpha) ayarlayabilirsiniz.
+        * HSL() ve HSLA() Fonksiyonları: HSL (Hue: 0-360 arası sayı değeri, Saturation: Yüzde, Lightness: Yüzde) renkler tanımlamanıza olanak sağlarlar. HSLA() fonksiyonunu kullanarak hem rengi hem de rengin görünürlüğünü (alpha) ayarlayabilirsiniz. 
+    -->
+
+    <table>
+
+        <img src="images/rgb.JPG" width="300" alt="">
+        <img src="images/rgb_hex_name.JPG" alt="">
+        <br><br>
+        <tr>
+            <th>Hue</th>
+            <th>Saturation</th>
+            <th>Lightness</th>
+        </tr>
+        <tr>
+            <td width="500">HSL renklerinde ton genellikle
+                açının rengi temsil ettiği bir renk çemberi olarak temsil edilir, 0'dan
+                360'a kadar değerlere sahip bir kaydırıcı olarak da gösterilebilir.
+            </td>
+            <td width="350">Doygunluk, bir renkteki gri miktarıdır. Doygunluk yüzde olarak
+                temsil edilir. % 100 tam doygunluk, % 0 ise grinin bir tonudur.</td>
+            <td width="350">Açıklık, bir renkteki beyaz (açıklık) veya siyah (koyuluk)
+                miktarıdır.
+                Açıklık yüzde olarak temsil edilir. % 0 açıklık siyah, % 100 açıklık beyaz
+                ve %50
+                açıklık normaldir. Açıklık bazen parlaklık olarak adlandırılır</td>
+        </tr>
+        <tr>
+            <td><img src="/images/hue.JPG" alt=""></td>
+            <td colspan="2"><img src="/images/saturation_and_lightness.JPG" alt=""></td>
+        </tr>
+    </table>
+    <br><br>
+    <img src="images/hsla.JPG" alt="">
+    <img src="images/hsla_values.JPG" alt="">
+
+    <br><br>
+    <a href="https://paletton.com/" target="_blank">CSS renklerini paletton.com'da
+        inceleyebilirsiniz</a>
+    <br><br>
+    <a href="https://www.w3schools.com/colors/colors_names.asp">CSS Renk isimlerini
+        inceleyebilirsiniz</a>
+    <br><br>
+
+    <!--
+        CSS'te kullanabileceğiniz renk değerleri hakkında detaylı bilgi almak için:
+        https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Values_and_units#Colors
+    -->
+
+
+
+
+
+    <!-- & Arkaplan Resmi -->
+    <!-- Bir HTML ögesine arka plan resmi uygulamak için background-image özelliği kullanılır. Alabileceği değerler şunlardır:
+
+        * none: Varsayılan değerdir. Arka plan resmi uygulanmaz.
+        * resmin-konumu: Arka plan olarak kullanılacak resmin konumunu belirtmek için url() 
+                        methodu kullanılır. Birden fazla arka plan resmi uygulanabilir. 
+                         
+    Örnek arkaplan adresi: https://s3-us-west-2.amazonaws.com/s.cdpn.io/131887/bright-background-with-dots_1055-3132.jpg
+    -->
+
+
+
+
+
+
+    <!-- background-repeat -->
+    <!-- Bir resmin arka plana nasıl döşeneceğini belirlemek için kullanılır. Şu değerleri alır:
+
+        * no-repeat: Arka plan resmini tekrar ettirmez.
+        * repeat-x: Arka plan resmini sadece yatay eksende tekrar ettirir.
+        * repeat-y: Arka plan resmini sadece dikey eksende tekrar ettirir.
+        * repeat: Varsayılan değerdir. Arka plan resmini hem yatay hem de dikey eksende 
+            tekrar ettirir. 
+     -->
+
+
+
+
+
+
+    <!-- background-size -->
+    <!-- Arka plan resminin nasıl boyutlandırılacağını ayarlamak için kullanılır. Şu değerleri alır:
+
+        * cover: Resmin en boy oranı korunarak kutu alanını tamamen kaplayacak biçimde 
+                    ayarlanır. Bu durumda, görüntünün bir kısmının kutunun dışına taşması muhtemeldir.
+        * contain: Resim kutu alanına sığacak biçimde ayarlanır. Bu durumda, görüntünün en 
+                    boy oranı kutununkinden farklıysa, görüntünün yatay veya dikey kenarlarında boşluklar olabilir.
+        * width: Resmin genişliğini ayarlar. Yükseklik verilen genişliğe göre en boy oranı 
+                    korunarak boyutlandırılır.
+        * width height: Resmin genişliğini ve yüksekliğini ayarlar. Bu durumda, resmin en 
+                    boy oranının bozulmamasına dikkat edilmelidir.
+    -->
+
+
+
+
+
+
+    <!-- background-position -->
+    <!-- Arka plan resminin konumu ayarlamak için kullanılır. Varsayılan olarak resmin konumu sol üst köşe referans alınarak ayarlanır. Söz dizimi şu şekildedir:
+
+    /* Anahtar değerler */
+        background-position: top;
+        background-position: bottom;
+        background-position: left;
+        background-position: right;
+        background-position: center;
+
+        /* Uzunluk değeri */
+        background-position: 0 0;
+        background-position: 1cm 2cm;
+        background-position: 10ch 8em;
+        background-position: 25% 75%;
+
+        /* Kenarlara göre referans vermek */
+        background-position: bottom 10px right 20px;
+        background-position: right 3em bottom 10px;
+        background-position: bottom 10px right;
+        background-position: top right 10px;
+     -->
+
+
+
+
+
+</body>
+
+</html>
