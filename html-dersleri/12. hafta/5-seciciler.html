@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1 {
+            color: red;
+            text-align: center;
+        }
+        h3 {
+            color: blue;
+        }
+        p {
+            color: blueviolet;
+        }
+        #mavi {
+            background-color: green;
+            width: 200px;
+            height: 100px;
+            border: 1px;
+            color: brown;
+        }
+        .sağda {
+            text-align: right;
+        }
+
+    </style>
+</head>
+
+<body>
+    <h1>Seçiciler</h1>
+    <h3>Eleman seçici</h3>
+    <p>tek bir html elemanı seçer</p>
+    <br><br>
+
+    
+
+
+    <!-- 
+        Biçimlendirme yapılacak html elemanının seçilmesini sağlar. Seçici türleri şunlardır:
+        Eleman seçici       : Tek bir html elemanını seçer
+        Grup seçici         : Birden fazla html elemanını seçer
+        Universal seçici    : Tüm html elemanlarını seçer
+        id seçici           : Belli bir id değerine sahip html elemanını seçer
+        class seçici        : Belli bir class değerine sahip html elemanlarını seçer
+        Eleman.class seçici : Belli bir class değerine sahip belli bir html ögesini seçer
+        Pseudo seçici       : Belli bir duruma sahip html elemanını seçer
+        Özellik seçici      : Belli bir özelliğe sahip html elemanını seçer.
+
+        Seçiciler ile ilgili daha fazla bilgi edinmek için:
+        https://www.w3schools.com/cssref/css_selectors.asp
+     -->
+
+    <!--  ************* Eleman Seçici **************
+        * Tek bir html elemanını seçer
+        * Seçici içinde bir ya da birden fazla özellik tanımlanabilir
+        * Özellikler alt alta ya da yan yana yazılabilir  
+    -->
+
+
+
+
+    <!-- *************** Grup Seçici ***************
+        * Birden fazla html elemanını seçer
+        * Tanımlanan özellikler grup seçicideki tüm elemanlara uygulanır. 
+    -->
+
+    <!-- **************** Evrensel Seçici (universal selector) ******************
+        * Tüm html elemanlarını seçer
+        * Tanımlanan özellikler sayfadaki tüm htmle elemanlarına uygulanır
+    -->
+
+    <!-- ***************** Tekil (id selector) Seçici *************** 
+        * Sadece belli bir id değerine sahip html komutunun seçilmesini sağlar
+    -->
+        <div id="mavi">Merhaba Belek üni</div>
+        <p>yazılım mühendisliği bölümü</p>
+        <br><br>
+        <div class="sağda">
+            <p>ileri web uygulamaları</p>
+            <p>bugün perşembe</p>
+        </div>
+
+
+
+
+    <!-- *****************Sınıf (Class selectors) Seçiciler ****************** 
+        * Belli bir class değerine sahip html elemanlarını seçer
+        * Aynı özellik birden fazla html elemanına uygulanmak istenirse ilgili 
+            elemanlara aynı class ismini veririz. 
+    -->
+
+
+
+
+
+    <!-- ******************* Komut ve Sınıf Seçiciler ***************
+        * Belli bir class değerine sahip belli bir html elemanını seçer
+        * Aynı class ismine sahip aynı html ögesi sayfada birden fazla yerde kullanılıyorsa, tanımlanan özellikler hepsine uygulanır  
+    -->
+
+
+
+    <!-- ******************* Sözde (durum) seçiciler (pseudo-classes) ********************
+        * Belli bir duruma sahip html elemanını seçer
+        * Sıklıkla kullanılan durumlar: 
+            :link           (bağlantı)
+            :visited        (ziyaret edilmiş):
+            :hover          (mouse ile üzerine gelindiğinde)
+            :active         (tıklanmış, seçilmi bağlantı)
+            :checked        (Seçili durumda olan her input elemanını seçer)
+            :focus          (odaklanılan input elemanını seçer)
+            :first-child    (Ebeveyni içindeki ilk html elemanını seçer)
+            :last-child     (Ebeveyni içindeki son html elemanını seçer)
+            p:nth-child(2)  (Ebeveyni içinde ikinci olan her p elemanını seçer)
+            p:nth-last-child(3)   (Ebeveyni içinde sondan üçüncü olan her p elemanını     
+                                    seçer)
+        * Daha fazla durum ve örneğini incelemek için aşağıdaki bağlantıyı ziyaret ediniz:
+            https://www.w3schools.com/css/css_pseudo_classes.asp
+    -->
+
+
+
+
+
+
+    <!-- ******************** Kısmi seçiciler (pseudo-elements) ********************** 
+        * Bir html elemanının belli bir kısmını seçmeye yarayan seçicilerdir
+        Örneğin: 
+            * tablonun tek satırları
+            * tablonun ilk satırı
+            * bir paragrafın ilk harfi vb.
+        *Sıklıkla kullanılan kısmi seçiciler:
+            ::first-line        (ilk satır)
+            ::first-letter      (ilk harf)
+            ::before            (önceki)
+            ::after             (sonraki)
+            ::marker            (liste madde imi)
+            ::selection         (seçilen kısım)
+        * Kısmi seçici örneklerini incelemek için aşağıdaki bağlantıyı ziyaret ediniz:
+            https://www.w3schools.com/css/css_pseudo_classes.asp
+    -->
+
+
+
+
+
+    <!-- ******************** Özellik (attribute selectors) Seçiciler *************
+        * Kendine ait bir özelliği ya da değeri olan html elemanlarını seçer
+        Örneğin 
+            * type özelliği text olan input elemanını seçmek için:
+                input[type="text"]
+            * target özelliği _blank olan bağlantıyı seçmek için:
+                a[target="_blank"]
+        * Özellik seçici örneklerini incelemek için aşağıdaki bağlantıyı ziyaret ediniz:
+        * https://www.w3schools.com/css/css_attribute_selectors.asp
+    -->
+
+
+
+
+    <!-- ************************ Seçici örnekleri *************************
+        *                   Evrensel seçici, tüm html elemanlarını seçer/tanımlar
+        p                   p elemanını seçer
+        .mavi               sınıf değeri mavi olan html elemenları seçer
+        p.mavi              sınıf değeri mavi olan p elemanları seçer
+        #urun               id değeri urun olan htmel elemanı seçer
+        div #urun           div tagı içindeki id değeri urun olan html elemanını seçer
+        p span              p tagı içindeki tüm span elemanlarını seçer
+        h1, p, a            h1, p ve a elemanlarını seçer
+        a:link              henüz ziyaret edilmemiş bağlantıları seçer
+        a:visited           ziyaret edilmiş bağlantıları seçer
+        a:hover             mouse ile üzerine gelinmiş olan bağlantıları seçer
+        input:focus         odaklanılmış input elemanını seçer
+        a[target]           target özelliği olan bağlantıları seçer
+        a[target="_blank"]  target özelliğinin değeri _blank olan bağlantıları seçer
+        img[title~="Belek"]  title değeri boşlukla ayrılmış Belek olan resimleri seçer
+    -->
+
+
+</body>
+
+</html>
