@@ -1,0 +1,10 @@
+﻿Türkiye'nin başkenti neresidir?|Ankara|İzmir|İstanbul|Bursa|A
+En büyük gezegen hangisidir?|Mars|Venüs|Jüpiter|Merkür|C
+İstanbul hangi kıtada yer alır?|Asya|Avrupa|Her ikisi|Afrika|C
+Dünya'nın uydusu hangisidir?|Ay|Mars|Venüs|Güneş|A
+Türkiye'nin en uzun nehri hangisidir?|Kızılırmak|Fırat|Dicle|Yeşilırmak|A
+Cumhuriyet ne zaman ilan edilmiştir?|1920|1921|1923|1925|C
+En hızlı kara hayvanı hangisidir?|Aslan|Çita|Leopar|Kaplan|B
+İstiklal Marşı'nın yazarı kimdir?|Mehmet Akif Ersoy|Nazım Hikmet|Yahya Kemal|Tevfik Fikret|A
+Güneş sisteminde kaç gezegen vardır?|7|8|9|6|B
+Türkiye'nin en kalabalık şehri hangisidir?|Ankara|İstanbul|İzmir|Bursa|B
